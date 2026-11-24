@@ -172,6 +172,18 @@ window.PROJECTS = [
     note: ""
   },
   {
+    name: "千名营销多行业管理平台",
+    en: "Qianming Marketing Platform",
+    icon: "🏢",
+    badge: "prod",
+    badgeText: "PHP 主力项目",
+    desc: "多年 PHP / Laravel 主力项目：企业管理平台（Laravel + Redis + Elasticsearch）四端规划、迭代与模块开发；配套在线课堂（Spring Cloud + MyBatis + Redis + ES）与知码管家小程序 / 公众号（Spring Boot + Vue / Nuxt）。",
+    tech: ["PHP", "Laravel", "Redis", "Elasticsearch", "Spring Cloud"],
+    gitee: "",
+    github: "",
+    note: "2020.06 — 至今"
+  },
+  {
     name: "居索平台（ijusuo.com）",
     en: "ijusuo Laravel",
     icon: "🔷",
