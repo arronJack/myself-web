@@ -21,8 +21,8 @@ window.PROJECTS = [
     icon: "🖥️",
     badge: "prod",
     badgeText: "桌面产品",
-    desc: "基于 PASM 引擎的桌面智能体工作室，PySide6 + PyInstaller + Inno Setup 打包，三平台（Gitee/GitHub/GitCode）分发与自升级通道。",
-    tech: ["Python", "PySide6", "PyInstaller", "Inno Setup"],
+    desc: "基于自研 PASM 认知引擎的桌面智能体工作室（PySide6），任产品负责人，主导产品定义与架构设计。接入 PASM V2 十九层认知栈，实现工具调用与技能编排，对接 DeepSeek 打通 AI Coding 工作流；从 0 搭建 PyInstaller + Inno Setup（DiskSpanning 分包）打包流水线，覆盖 Gitee / GitHub / GitCode 三平台发布与 latest.json 自升级通道；推行 semver + git tag + 三远端 SHA 校验 + 仅 fast-forward 的版本治理，联动 pasm-skills / pasm-agents 开源包形成完整链路。",
+    tech: ["Python", "PySide6", "PyInstaller", "Inno Setup", "PASM V2", "DeepSeek", "AI Coding"],
     gitee: "https://gitee.com/arronzheng/pasm-qclaw",
     github: "",
     note: ""
